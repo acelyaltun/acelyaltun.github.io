@@ -8,6 +8,10 @@ author_profile: true
 ## Teaching Assistant, University of Washington
 
 
+**POL S 336: Political Violence**  
+Instructor: Prof. Gabriella Levy  
+*Winter 2027*
+
 **POL S 331: Middle East and North Africa**  
 Instructor: Prof. Asli Cansunar  
 *Winter 2026*
