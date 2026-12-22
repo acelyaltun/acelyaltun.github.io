@@ -17,14 +17,12 @@ Outside of research and being a cat mom, I spend my time weight lifting, watchin
   <li data-num="3">
     <a class="paper-title" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7514599" target="_blank" rel="noopener noreferrer">Tracing Autocrats: Rethinking Repertoire of Repression and Measurement</a>
     <span class="paper-venue">Under review.</span>
-    <span class="paper-venue">Ione E. Curtis Graduate Research Grant (2026-2027), University of Washington</span>
   </li>
   <li data-num="2">
     <span class="paper-title-plain">Fig Gardens in Syria: Legacies of Repression on Dissent</span>
   </li>
   <li data-num="1">
-    <span class="paper-title-plain">Voting with the Fallen: Electoral Consequences of Conflict Commemoration</span>
-    <span class="paper-venue">With Asli Cansunar, Merve Edeer, and Efe Tokdemir</span>
+    <span class="paper-title-plain">Voting with the Fallen: Electoral Consequences of Conflict Commemoration</span> (with Asli Cansunar, Merve Edeer, and Efe Tokdemir)
   </li>
 </ul>
 
