@@ -1,3 +1,44 @@
-.page, .archive { font-size: 0.9em; }
+/* ==========================================================================
+   Custom overrides
+   ========================================================================== */
 
 :root { --global-footer-bg-color: #fff; }
+
+/* ---- Content typography (reference site: 14px/1.5, #595959) ---- */
+.page, .archive {
+  font-size: 0.8em;
+  color: #595959;
+}
+
+/* Lighter, less shouty headings (reference uses weight 500) */
+.page__title,
+.archive h1, .archive h2, .archive h3,
+.page__content h1, .page__content h2, .page__content h3 {
+  font-weight: 500;
+  color: #393939;
+}
+
+/* ---- Top navigation: name left, links right, compact ---- */
+.masthead__inner-wrap { padding: 0.35em 1em; }
+
+.greedy-nav .visible-links {
+  display: flex;
+  align-items: center;
+  width: 100%;
+
+  li { display: block; }
+
+  /* site name stays on the left; everything else is pushed right */
+  li:first-child { margin-right: auto; }
+}
+
+.greedy-nav a {
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+.greedy-nav .visible-links li:not(:first-child) a {
+  color: #1f5f70;
+
+  &:hover { color: #14434f; }
+}
