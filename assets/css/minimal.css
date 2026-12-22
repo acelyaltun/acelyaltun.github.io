@@ -480,3 +480,38 @@ html {
   padding-left: 10px;
   margin: 8px 0 0 10px;
 }
+
+/* ===== Link colour: purple in place of the theme's blue ===== */
+
+a {
+  color: #7952b3;
+}
+
+a:hover {
+  color: #5c3b8c;
+}
+
+.site-nav a {
+  color: #7952b3;
+}
+
+.site-nav a:hover {
+  color: #5c3b8c;
+}
+
+.site-nav a.active {
+  color: #222;
+  border-bottom-color: #7952b3;
+}
+
+.paper-list .paper-title {
+  color: #7952b3;
+}
+
+.paper-list .paper-title:hover {
+  color: #5c3b8c;
+}
+
+header h1 a:hover {
+  color: #7952b3;
+}
