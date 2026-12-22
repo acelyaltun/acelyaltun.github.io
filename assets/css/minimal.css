@@ -434,6 +434,8 @@ header .credits {
 
 .paper-list.bullets > li::before {
   content: "\2022";
+  font-size: 1.5em;
+  line-height: 1;
 }
 
 /* ===== Keep the centred layout from shifting between pages =====
