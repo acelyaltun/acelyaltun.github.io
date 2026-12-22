@@ -15,7 +15,7 @@ author_profile: true
 </style>
 
 <div class="wp">
-  <p class="wp-title"><span class="wp-num">[3]</span><strong>Tracing Autocrats: Rethinking Repertoire of Repression and Measurement</strong> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7514599" style="background-color: #e6f2f5; color: #1f5f70; border: 1px solid #1f5f70; border-radius: 999px; padding: 2px 10px; font-size: 0.75em; font-weight: 600; text-decoration: none; margin-left: 8px; display: inline-block; vertical-align: middle; white-space: nowrap;">Under Review</a></p>
+  <p class="wp-title"><span class="wp-num">[3]</span><strong>Tracing Autocrats: Rethinking Repertoire of Repression and Measurement</strong> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7514599" style="background-color: #e6f2f5; color: #1f5f70; border: 1px solid #1f5f70; border-radius: 999px; padding: 2px 10px; font-size: 0.75em; font-weight: 600; text-decoration: none; margin-left: 8px; display: inline-block; vertical-align: middle; white-space: nowrap; text-indent: 0;">Under Review</a></p>
   <p class="wp-detail">Ione E. Curtis Graduate Research Grant (2026-2027), University of Washington</p>
 </div>
 
