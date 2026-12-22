@@ -8,4 +8,4 @@ redirect_from:
 
 <p><a href="/files/CV_Altun.pdf" target="_blank" rel="noopener noreferrer">Download CV (PDF)</a></p>
 
-<iframe src="/files/CV_Altun.pdf" title="Curriculum Vitae" style="width:100%;height:700px;border:1px solid #e5e5e5;"></iframe>
+<iframe src="/files/CV_Altun.pdf#navpanes=0&amp;view=FitH" title="Curriculum Vitae" style="width:100%;height:700px;border:1px solid #e5e5e5;"></iframe>
