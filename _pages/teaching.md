@@ -1,8 +1,7 @@
 ---
-layout: archive
+layout: minimal
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
 ---
 
 ## Teaching Assistant, University of Washington
