@@ -452,3 +452,31 @@ header .credits {
 html {
   scrollbar-gutter: stable;
 }
+
+/* ===== Collapsible "Info" panel (like the reference site's abstract toggle) ===== */
+
+.info-toggle > summary {
+  cursor: pointer;
+  color: #595959;
+  display: inline-block;
+  list-style: none;
+}
+
+.info-toggle > summary::-webkit-details-marker {
+  display: none;
+}
+
+.info-toggle > summary::before {
+  content: "\25B6\00a0";
+  font-size: 0.8em;
+}
+
+.info-toggle[open] > summary::before {
+  content: "\25BC\00a0";
+}
+
+.info-toggle .info-body {
+  border-left: 1px solid #595959;
+  padding-left: 10px;
+  margin: 8px 0 0 10px;
+}
