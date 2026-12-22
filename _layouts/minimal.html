@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.url != '/' and page.title %}{{ page.title }} - {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+    <meta name="description" content="{{ site.description }}">
+    <link rel="stylesheet" href="{{ '/assets/css/minimal.css' | relative_url }}">
+    <link rel="shortcut icon" href="{{ '/images/favicon.ico' | relative_url }}">
+  </head>
+  <body>
+    <div class="wrapper">
+
+      <header>
+        <a href="{{ '/' | relative_url }}"><img class="profile-photo" src="{{ '/images/' | append: site.author.avatar | relative_url }}" alt="{{ site.author.name }}"></a>
+        <h1><a href="{{ '/' | relative_url }}">{{ site.author.name }}</a></h1>
+        <p>{{ site.author.bio }}</p>
+        <p>{{ site.author.employer }}</p>
+        <p>{{ site.author.location }}</p>
+        <p><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+        <p><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+        <p class="credits">Hosted on GitHub Pages</p>
+      </header>
+
+      <section>
+        <nav class="site-nav">
+          <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>About</a>
+          {% for link in site.data.navigation.main %}
+          <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} class="active"{% endif %}>{{ link.title }}</a>
+          {% endfor %}
+        </nav>
+
+        {{ content }}
+      </section>
+
+    </div>
+  </body>
+</html>
