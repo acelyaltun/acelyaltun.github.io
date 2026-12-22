@@ -12,6 +12,12 @@
   <body>
     <div class="wrapper">
 
+      <nav class="site-nav">
+        {% for link in site.data.navigation.main %}
+        <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} class="active"{% endif %}>{{ link.title }}</a>
+        {% endfor %}
+      </nav>
+
       <header>
         <a href="{{ '/' | relative_url }}"><img class="profile-photo" src="{{ '/images/' | append: site.author.avatar | relative_url }}" alt="{{ site.author.name }}"></a>
         <h1><a href="{{ '/' | relative_url }}">{{ site.author.name }}</a></h1>
@@ -24,12 +30,6 @@
       </header>
 
       <section>
-        <nav class="site-nav">
-          {% for link in site.data.navigation.main %}
-          <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} class="active"{% endif %}>{{ link.title }}</a>
-          {% endfor %}
-        </nav>
-
         {{ content }}
       </section>
 
