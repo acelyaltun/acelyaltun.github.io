@@ -429,3 +429,9 @@ header .credits {
   font-size: 11px;
   color: #999;
 }
+
+/* ===== Bulleted variant of the numbered paper list ===== */
+
+.paper-list.bullets > li::before {
+  content: "\2022";
+}
