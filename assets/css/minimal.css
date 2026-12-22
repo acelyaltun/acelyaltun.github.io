@@ -435,3 +435,12 @@ header .credits {
 .paper-list.bullets > li::before {
   content: "\2022";
 }
+
+/* ===== Keep the centred layout from shifting between pages =====
+   Short pages have no scrollbar, long ones do; since .wrapper is
+   centred, that 15px difference moved everything ~7px sideways.
+   Reserving the gutter on every page keeps it still. */
+
+html {
+  scrollbar-gutter: stable;
+}
